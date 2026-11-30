@@ -1,0 +1,29 @@
+{
+  "title": "Data and R code for: Evolving in the heat: Thermal plasticity and recent adaptation of vegetative and reproductive traits to climate change",
+  "upload_type": "dataset",
+  "version": "v1.0-submission",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "description": "Raw and processed data and R code for the greenhouse common garden (7 populations, 14 ancestral and descendant accessions, four temperature treatments) and the outdoor transplant experiment (Sussex, Meise, Helsinki, Oulu) on <i>Hypericum perforatum</i>, used to quantify thermal plasticity, temporal divergence and natural selection. Run run_all.R from the project root to reproduce all analyses, figures and tables. See README.md for file structure and variable descriptions.",
+  "creators": [
+    {"name": "Romero-Bravo, Andrés", "affiliation": "Lund University, Sweden; University of Sussex, UK", "orcid": "0000-0003-0810-363X"},
+    {"name": "Mattila, Anniina L. K.", "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland", "orcid": "0000-0002-6546-6528"},
+    {"name": "Møller, Charlotte", "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland; University of Copenhagen, Denmark", "orcid": "0000-0002-6563-1490"},
+    {"name": "Castellanos, Maria Clara", "affiliation": "University of Sussex, UK", "orcid": "0000-0002-9967-355X"},
+    {"name": "Opedal, Øystein H.", "affiliation": "Lund University, Sweden", "orcid": "0000-0002-7841-6933"},
+    {"name": "Edwards, Alba", "affiliation": "University of Sussex, UK", "orcid": "0009-0004-2351-8256"},
+    {"name": "Godefroid, Sandrine", "affiliation": "Meise Botanic Garden, Belgium", "orcid": "0000-0002-1893-9249"},
+    {"name": "Koivusaari, Susanna H. M.", "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland; Finnish Environment Institute (Syke), Finland; Department of Geosciences and Geography, University of Helsinki, Finland", "orcid": "0009-0009-3183-8870"},
+    {"name": "Levo, Martti", "affiliation": "University of Helsinki, Finland", "orcid": "0009-0006-0898-7374"},
+    {"name": "Palmer, Apollonia", "affiliation": "University of Sussex, UK"},
+    {"name": "Pietikäinen, Laura A.", "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland", "orcid": "0009-0008-1524-4880"},
+    {"name": "Ruotsalainen, Anna L.", "affiliation": "University of Oulu, Finland", "orcid": "0000-0001-6621-0375"},
+    {"name": "Hyvärinen, Marko-Tapio", "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland", "orcid": "0000-0001-8736-0946"},
+    {"name": "Hällfors, Maria H.", "affiliation": "Finnish Environment Institute (Syke), Finland; University of Helsinki, Finland", "orcid": "0000-0002-6890-8942"}
+  ],
+  "keywords": [
+    "Hypericum perforatum", "thermal plasticity", "climate change", "contemporary evolution",
+    "local adaptation", "resurrection ecology", "divergence-first", "genetic compensation"
+  ]
+}
