@@ -1,0 +1,84 @@
+{
+  "title": "Data and R code for: Evolving in the heat: Recent adaptation of vegetative and reproductive traits to climate change",
+  "upload_type": "dataset",
+  "description": "Data and R code for the greenhouse common garden and transplant experiments on ancestral and descendant accessions of Hypericum perforatum, used to quantify thermal plasticity, temporal divergence and natural selection. See README.md for file structure and how to reproduce the analyses.",
+  "creators": [
+    {
+      "name": "Romero-Bravo, Andrés",
+      "affiliation": "Lund University, Sweden; University of Sussex, UK",
+      "orcid": "0000-0003-0810-363X"
+    },
+    {
+      "name": "Mattila, Anniina L. K.",
+      "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland",
+      "orcid": "0000-0002-6546-6528"
+    },
+    {
+      "name": "Møller, Charlotte",
+      "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland; University of Copenhagen, Denmark",
+      "orcid": "0000-0002-6563-1490"
+    },
+    {
+      "name": "Castellanos, Maria Clara",
+      "affiliation": "University of Sussex, UK",
+      "orcid": "0000-0002-9967-355X"
+    },
+    {
+      "name": "Opedal, Øystein",
+      "affiliation": "Lund University, Sweden",
+      "orcid": "0000-0002-7841-6933"
+    },
+    {
+      "name": "Edwards, Alba",
+      "affiliation": "University of Sussex, UK",
+      "orcid": "0009-0004-2351-8256"
+    },
+    {
+      "name": "Godefroid, Sandrine",
+      "affiliation": "Meise Botanic Garden, Belgium",
+      "orcid": "0000-0002-1893-9249"
+    },
+    {
+      "name": "Koivusaari, Susanna",
+      "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland; Finnish Environment Institute (Syke), Finland",
+      "orcid": "0009-0009-3183-8870"
+    },
+    {
+      "name": "Levo, Martti J.",
+      "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland; University of Helsinki, Finland",
+      "orcid": "0009-0006-0898-7374"
+    },
+    {
+      "name": "Palmer, Apollonia",
+      "affiliation": "University of Sussex, UK"
+    },
+    {
+      "name": "Pietikäinen, Laura A.",
+      "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland",
+      "orcid": "0009-0008-1524-4880"
+    },
+    {
+      "name": "Ruotsalainen, Annu",
+      "affiliation": "University of Oulu, Finland",
+      "orcid": "0000-0001-6621-0375"
+    },
+    {
+      "name": "Hyvärinen, Marko-Tapio",
+      "affiliation": "Finnish Museum of Natural History, University of Helsinki, Finland",
+      "orcid": "0000-0001-8736-0946"
+    },
+    {
+      "name": "Hällfors, Maria",
+      "affiliation": "Finnish Environment Institute (Syke), Finland; University of Helsinki, Finland",
+      "orcid": "0000-0002-6890-8942"
+    }
+  ],
+  "keywords": [
+    "Hypericum perforatum",
+    "resurrection ecology",
+    "thermal plasticity",
+    "contemporary evolution",
+    "natural selection",
+    "climate change"
+  ]
+}

@@ -1,0 +1,7 @@
+"Trait","mean_16","mean_28","temperature_effect","response_to_warming","beta_SUS","direction_of_selection","aligned"
+"Height",61.874,63.879,2.004,"Increase",0.82,"Increase","Yes"
+"Leaf pairs",24.883,33.293,8.411,"Increase",-0.607,"Decrease","No"
+"Flowering day",149.518,100.569,-48.949,"Decrease",-1.134,"Decrease","Yes"
+"Flower diameter",33.027,25.768,-7.259,"Decrease",-0.918,"Decrease","Yes"
+"Flower area",412.181,263.756,-148.425,"Decrease",-0.285,"Decrease","Yes"
+"Flower number",92.923,70.335,-22.588,"Decrease",0.55,"Increase","No"

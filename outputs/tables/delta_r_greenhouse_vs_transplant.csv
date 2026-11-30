@@ -1,0 +1,7 @@
+"","height","leaf pairs","flowering day","flower area","flower number","capsules"
+"height",0,-0.071,0.48,0.016,-0.1,0.325
+"leaf pairs",-0.071,0,-0.134,-0.147,-0.039,-0.325
+"flowering day",0.48,-0.134,0,0.381,0.528,-0.482
+"flower area",0.016,-0.147,0.381,0,-0.134,0.258
+"flower number",-0.1,-0.039,0.528,-0.134,0,-0.323
+"capsules",0.325,-0.325,-0.482,0.258,-0.323,0

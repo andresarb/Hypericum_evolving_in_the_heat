@@ -1,0 +1,55 @@
+"Trait","site","time","emmean","SE","df","lower.CL","upper.CL","diff","SE_diff","df_diff","t.ratio","p.value"
+"Height","SUS","ancestral",31.947,1.391,62.937,29.167,34.728,1.54,1.79,332.768,0.86,0.39
+"Height","SUS","descendant",33.488,1.246,43.932,30.976,36,NA,NA,NA,NA,NA
+"Height","MEI","ancestral",31.668,1.222,40.601,29.199,34.137,0.412,1.704,333.991,0.242,0.809
+"Height","MEI","descendant",32.08,1.286,49.888,29.497,34.664,NA,NA,NA,NA,NA
+"Height","HEL","ancestral",24.86,1.354,57.863,22.149,27.571,3.749,1.827,332.935,2.052,0.041
+"Height","HEL","descendant",28.609,1.33,57.315,25.945,31.272,NA,NA,NA,NA,NA
+"Height","OUL","ancestral",38.927,1.128,31.949,36.628,41.225,-0.875,1.506,332.262,-0.581,0.562
+"Height","OUL","descendant",38.051,1.119,30.982,35.77,40.333,NA,NA,NA,NA,NA
+"Leaf pairs","SUS","ancestral",19.661,0.886,7.288,17.582,21.74,-1.265,0.862,332.141,-1.468,0.143
+"Leaf pairs","SUS","descendant",18.396,0.835,5.763,16.332,20.46,NA,NA,NA,NA,NA
+"Leaf pairs","MEI","ancestral",24.161,0.827,5.531,22.096,26.226,-3.437,0.819,332.629,-4.194,0
+"Leaf pairs","MEI","descendant",20.724,0.849,6.163,18.659,22.788,NA,NA,NA,NA,NA
+"Leaf pairs","HEL","ancestral",15.591,0.873,6.865,13.519,17.664,0.765,0.879,332.196,0.87,0.385
+"Leaf pairs","HEL","descendant",16.356,0.865,6.642,14.288,18.424,NA,NA,NA,NA,NA
+"Leaf pairs","OUL","ancestral",19.121,0.796,4.768,17.045,21.197,-1.964,0.726,332.044,-2.707,0.007
+"Leaf pairs","OUL","descendant",17.157,0.793,4.695,15.079,19.235,NA,NA,NA,NA,NA
+"Flowering day","SUS","ancestral",113.863,3.049,4.968,106.01,121.716,-5.017,2.752,139.199,-1.823,0.07
+"Flowering day","SUS","descendant",108.846,2.836,3.741,100.751,116.941,NA,NA,NA,NA,NA
+"Flowering day","MEI","ancestral",140.471,5.768,46.002,128.861,152.081,-4.035,6.132,139.748,-0.658,0.512
+"Flowering day","MEI","descendant",136.436,3.844,12.049,128.065,144.806,NA,NA,NA,NA,NA
+"Flowering day","HEL","ancestral",113.377,3.461,8.237,105.436,121.318,-6.628,3.693,139.124,-1.794,0.075
+"Flowering day","HEL","descendant",106.749,3.371,7.383,98.862,114.636,NA,NA,NA,NA,NA
+"Flowering day","OUL","ancestral",102.622,4.062,13.659,93.89,111.355,-8.491,7.486,139.271,-1.134,0.259
+"Flowering day","OUL","descendant",94.131,7.256,77.877,79.686,108.576,NA,NA,NA,NA,NA
+"Flower diameter","SUS","ancestral",23.727,0.442,27.023,22.82,24.635,1.071,0.561,112.861,1.908,0.059
+"Flower diameter","SUS","descendant",24.798,0.347,11.37,24.038,25.559,NA,NA,NA,NA,NA
+"Flower diameter","HEL","ancestral",24.505,0.667,71.527,23.176,25.834,-1.053,0.854,112.642,-1.233,0.22
+"Flower diameter","HEL","descendant",23.452,0.546,40.156,22.348,24.556,NA,NA,NA,NA,NA
+"Flower diameter","OUL","ancestral",25.676,0.596,27.716,24.454,26.897,-0.575,0.92,112.674,-0.625,0.533
+"Flower diameter","OUL","descendant",25.101,0.813,36.523,23.453,26.75,NA,NA,NA,NA,NA
+"Flower area","SUS","ancestral",224.987,9.119,24.851,206.2,243.774,26.949,11.467,112.796,2.35,0.021
+"Flower area","SUS","descendant",251.936,7.195,10.56,236.018,267.853,NA,NA,NA,NA,NA
+"Flower area","HEL","ancestral",236.579,13.675,68.204,209.292,263.866,-17.975,17.44,112.566,-1.031,0.305
+"Flower area","HEL","descendant",218.604,11.222,37.969,195.886,241.322,NA,NA,NA,NA,NA
+"Flower area","OUL","ancestral",241.234,12.211,27.617,216.207,266.262,20.548,18.789,112.594,1.094,0.276
+"Flower area","OUL","descendant",261.782,16.604,37.956,228.169,295.396,NA,NA,NA,NA,NA
+"Flower number","SUS","ancestral",228.13,54.326,2.847,49.869,406.391,89.9,31.31,249.038,2.871,0.004
+"Flower number","SUS","descendant",318.03,53.241,2.627,134.143,501.917,NA,NA,NA,NA,NA
+"Flower number","HEL","ancestral",138.65,54.037,2.787,-40.986,318.286,-2.791,31.955,249.06,-0.087,0.93
+"Flower number","HEL","descendant",135.859,53.86,2.752,-44.624,316.342,NA,NA,NA,NA,NA
+"Flower number","OUL","ancestral",106.492,52.431,2.472,-82.471,295.454,-23.078,26.353,249.013,-0.876,0.382
+"Flower number","OUL","descendant",83.414,52.368,2.46,-105.979,272.807,NA,NA,NA,NA,NA
+"Capsules","SUS","ancestral",155.331,23.555,5.949,97.574,213.088,93.458,22.015,230.12,4.245,0
+"Capsules","SUS","descendant",248.788,22.181,4.705,190.679,306.898,NA,NA,NA,NA,NA
+"Capsules","MEI","ancestral",-3.986,22.205,4.717,-62.109,54.138,22.019,21.375,230.802,1.03,0.304
+"Capsules","MEI","descendant",18.033,22.765,5.219,-39.757,75.822,NA,NA,NA,NA,NA
+"Capsules","HEL","ancestral",79.33,23.38,5.782,21.596,137.065,24.056,22.896,230.257,1.051,0.295
+"Capsules","HEL","descendant",103.386,23.157,5.596,45.718,161.054,NA,NA,NA,NA,NA
+"Fruit set","SUS","ancestral",0.63,0.051,23.768,0.524,0.736,0.052,0.069,113.57,0.763,0.447
+"Fruit set","SUS","descendant",0.682,0.047,19.413,0.584,0.78,NA,NA,NA,NA,NA
+"Fruit set","MEI","ancestral",1,0.126,88.767,0.75,1.25,-0.245,0.146,114.99,-1.674,0.097
+"Fruit set","MEI","descendant",0.755,0.079,70.427,0.596,0.913,NA,NA,NA,NA,NA
+"Fruit set","HEL","ancestral",0.441,0.062,50.306,0.316,0.565,0.127,0.085,113.217,1.496,0.137
+"Fruit set","HEL","descendant",0.567,0.058,40.045,0.45,0.684,NA,NA,NA,NA,NA

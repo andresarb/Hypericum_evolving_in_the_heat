@@ -1,0 +1,16 @@
+Matrix correlation r = 0.431 ; r2 = 0.186 
+
+Mantel statistic based on Pearson's product-moment correlation 
+
+Call:
+mantel(xdis = as.dist(pcor_gh), ydis = as.dist(pcor_field), permutations = 9999) 
+
+Mantel statistic r: 0.4308 
+      Significance: 0.073611 
+
+Upper quantiles of permutations (null model):
+  90%   95% 97.5%   99% 
+0.386 0.506 0.575 0.637 
+Permutation: free
+Number of permutations: 719
+

@@ -1,0 +1,14 @@
+Complete cases per site x time:
+     
+      ancestral descendant
+  SUS        23         32
+  MEI         1          7
+  HEL        11         16
+  OUL        13          3
+          Df  Pillai approx F num Df den Df  Pr(>F)    
+site       3 1.84020  18.4447     24    279 < 2e-16 ***
+time       1 0.18718   2.6196      8     91 0.01256 *  
+site:time  3 0.39864   1.7814     24    279 0.01537 *  
+Residuals 98                                           
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
